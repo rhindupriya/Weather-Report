@@ -1,0 +1,6 @@
+{
+  "name": "Mausam — All-India Weather",
+  "description": "Real-time weather conditions, 7-day forecasts, Indian Air Quality Index, and interactive weather map across all Indian states and union territories.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
